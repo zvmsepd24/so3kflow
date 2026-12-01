@@ -1,0 +1,7 @@
+torch>=2.4
+numpy
+scipy
+matplotlib
+# ROGSH baseline: cleaning and its 1.5 deg table
+scikit-learn>=1.3
+orix==0.15.0    # the 1.5 deg table was checked with this version
